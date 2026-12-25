@@ -1,6 +1,6 @@
 """Replay OpenCompass PR #2868 with Python 3.9+ and NumPy, without inference.
 
-Run from a trusted OpenCompass checkout at 359f6bf5 or a1112388.
+Run from a trusted OpenCompass checkout at 359f6bf5 or 5682038d.
 Cache the data once and reuse the same file on both revisions.
 
     rev=5a1a52214521590b075f545b76a4f5ce666345e3
@@ -62,6 +62,9 @@ formats = {
     'Answer: The answer is {answer}. BECAUSE: {solution}',
     'solution_and_answer': 'Answer: {solution} The answer is {answer}.',
     'Plain label': 'The answer is {letter}.',
+    'Comma after label': '{letter}, because I counted the rows.',
+    'Hyphen after label': '{letter}- The correct option.',
+    'Introductory prose': 'By count, the answer is ({letter}).',
 }
 gold_errors = dict.fromkeys(formats, 0)
 choice_errors = dict.fromkeys(formats, 0)
